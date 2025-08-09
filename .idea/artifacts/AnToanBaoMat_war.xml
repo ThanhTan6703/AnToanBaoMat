@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="AnToanBaoMat:war">
+    <output-path>$PROJECT_DIR$/out/artifacts/AnToanBaoMat_war</output-path>
+    <root id="root">
+      <element id="artifact" artifact-name="AnToanBaoMat:war exploded" />
+    </root>
+  </artifact>
+</component>
